@@ -1,0 +1,3 @@
+The Business Sales Overview Dashboard provides a clear and interactive analysis of overall sales performance using Power BI. 
+It highlights key KPIs including Total Sales (306K), Total Profit (61K), and Total Margin (0.20), along with detailed visualizations such as city-wise sales, monthly sales and profit trends, category-wise sales distribution, and state-wise quantity versus sales comparison. Interactive filters for city, category, and date range allow dynamic data exploration. 
+This dashboard helps identify top-performing regions and categories, track monthly performance patterns, and support data-driven business decision-making.
